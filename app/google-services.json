@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "966042630885",
+    "project_id": "cafxx-with-book",
+    "storage_bucket": "cafxx-with-book.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966042630885:android:9172b49b6208996b4e720c",
+        "android_client_info": {
+          "package_name": "com.example.admincafxxwithbook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-o3wJ8r-Iu3JPAvDHbfSietj_Nikpp4M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
